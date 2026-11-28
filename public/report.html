@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Item</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h2>Report an Item</h2>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+
+    <div class="auth-box">
+        <h2>Lost / Found Report</h2>
+
+        <form id="reportForm">
+            <input id="title" placeholder="Item Name" required>
+
+            <input id="category" placeholder="Category" required>
+
+            <textarea id="description" placeholder="Description" required></textarea>
+
+            <input id="location" placeholder="Location" required>
+
+            <label>Date:</label>
+            <input id="date" type="date" required>
+
+            <select id="type" required>
+                <option value="lost">Lost Item</option>
+                <option value="found">Found Item</option>
+            </select>
+
+            <input id="imageUrl" type="url" placeholder="Image URL (optional)">
+
+            <button type="submit">Submit Report</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

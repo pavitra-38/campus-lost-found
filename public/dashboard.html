@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h2>Student Dashboard</h2>
+        <div>
+            <a href="report.html">Report Item</a>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2 id="welcome">Welcome</h2>
+
+        <h3>Search Items</h3>
+        <input type="text" id="search" placeholder="Search by name or location">
+        <select id="filterType">
+            <option value="">All Items</option>
+            <option value="lost">Lost</option>
+            <option value="found">Found</option>
+        </select>
+        <button onclick="loadItems()">Search</button>
+
+        <h3>Available Items</h3>
+        <div id="items" class="items-grid"></div>
+
+        <h3>My Claims</h3>
+        <div id="myClaims"></div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

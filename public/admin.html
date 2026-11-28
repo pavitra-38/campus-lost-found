@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Admin Dashboard</h2>
+        <button onclick="logout()">Logout</button>
+    </nav>
+
+    <main class="container">
+        <h2>Portal Statistics</h2>
+        <div id="stats" class="stats-grid"></div>
+
+        <h2>All Claims</h2>
+        <div id="claims"></div>
+
+        <h2>Duplicate Item Alerts</h2>
+        <div id="duplicates"></div>
+
+        <h2>Registered Users</h2>
+        <div id="users"></div>
+
+        <h2>Reported Items</h2>
+        <div id="adminItems"></div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
