@@ -1,6 +1,6 @@
 const express = require("express");
 const User = require("../models/User");
-const Item = require("../models/item");
+const Item = require("../models/Item");
 const Claim = require("../models/claim");
 const { protect, adminOnly } = require("../middleware/auth");
 
